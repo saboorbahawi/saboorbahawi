@@ -40,4 +40,4 @@ I am a passionate web developer, graphic designer, and IT professional with a di
 
 Feel free to explore my repositories and reach out for collaborations or inquiries! 📩
 
-[![Pakistan Proxy: listed on Ext Ops Panel](<https://extops.dev/extensions/fjbnmgiinijbbpcelcjmmhkdghdicjpf/banner/pulse-run/card-light.svg>)](<https://extops.dev/extensions/fjbnmgiinijbbpcelcjmmhkdghdicjpf>)
+[![Pakistan Proxy: listed on Ext Ops Panel](https://extops.dev/extensions/fjbnmgiinijbbpcelcjmmhkdghdicjpf/banner/terminal-pro/pill-dark.svg)](https://extops.dev/extensions/fjbnmgiinijbbpcelcjmmhkdghdicjpf)
